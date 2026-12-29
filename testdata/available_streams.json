@@ -1,0 +1,337 @@
+{
+  "streams": [
+    {
+      "stream": {
+        "name": "customers",
+        "namespace": "inventory",
+        "type_schema": {
+          "properties": {
+            "_cdc_binlog_file_name": {
+              "destination_column_name": "_cdc_binlog_file_name",
+              "olake_column": true,
+              "type": [
+                "null",
+                "string"
+              ]
+            },
+            "_cdc_binlog_file_pos": {
+              "destination_column_name": "_cdc_binlog_file_pos",
+              "olake_column": true,
+              "type": [
+                "integer",
+                "null"
+              ]
+            },
+            "_cdc_timestamp": {
+              "destination_column_name": "_cdc_timestamp",
+              "olake_column": true,
+              "type": [
+                "null",
+                "timestamp_micro"
+              ]
+            },
+            "_olake_id": {
+              "destination_column_name": "_olake_id",
+              "olake_column": true,
+              "type": [
+                "null",
+                "string"
+              ]
+            },
+            "_olake_timestamp": {
+              "destination_column_name": "_olake_timestamp",
+              "olake_column": true,
+              "type": [
+                "null",
+                "timestamp_micro"
+              ]
+            },
+            "_op_type": {
+              "destination_column_name": "_op_type",
+              "olake_column": true,
+              "type": [
+                "null",
+                "string"
+              ]
+            },
+            "data": {
+              "destination_column_name": "data",
+              "type": [
+                "null",
+                "string"
+              ]
+            },
+            "id": {
+              "destination_column_name": "id",
+              "type": [
+                "integer_small"
+              ]
+            }
+          }
+        },
+        "supported_sync_modes": [
+          "incremental",
+          "cdc",
+          "strict_cdc",
+          "full_refresh"
+        ],
+        "available_update_types": [
+          "eq",
+          "pos",
+          "dv"
+        ],
+        "available_write_modes": [
+          "append",
+          "upsert"
+        ],
+        "sync_mode": "cdc",
+        "destination_database": "mysql:inventory",
+        "destination_table": "customers",
+        "selectable_columns": [
+          "_cdc_binlog_file_name",
+          "_cdc_binlog_file_pos",
+          "_cdc_timestamp",
+          "_olake_id",
+          "_olake_timestamp",
+          "_op_type",
+          "data",
+          "id"
+        ],
+        "default_stream_properties": {
+          "normalization": true,
+          "append_mode": false,
+          "update_type": "eq"
+        },
+        "available_cursor_fields": [
+          "data",
+          "id"
+        ],
+        "source_defined_primary_key": [
+          "id"
+        ]
+      }
+    },
+    {
+      "stream": {
+        "name": "events",
+        "namespace": "inventory",
+        "type_schema": {
+          "properties": {
+            "_cdc_binlog_file_name": {
+              "destination_column_name": "_cdc_binlog_file_name",
+              "olake_column": true,
+              "type": [
+                "null",
+                "string"
+              ]
+            },
+            "_cdc_binlog_file_pos": {
+              "destination_column_name": "_cdc_binlog_file_pos",
+              "olake_column": true,
+              "type": [
+                "integer",
+                "null"
+              ]
+            },
+            "_cdc_timestamp": {
+              "destination_column_name": "_cdc_timestamp",
+              "olake_column": true,
+              "type": [
+                "null",
+                "timestamp_micro"
+              ]
+            },
+            "_olake_id": {
+              "destination_column_name": "_olake_id",
+              "olake_column": true,
+              "type": [
+                "null",
+                "string"
+              ]
+            },
+            "_olake_timestamp": {
+              "destination_column_name": "_olake_timestamp",
+              "olake_column": true,
+              "type": [
+                "null",
+                "timestamp_micro"
+              ]
+            },
+            "_op_type": {
+              "destination_column_name": "_op_type",
+              "olake_column": true,
+              "type": [
+                "null",
+                "string"
+              ]
+            },
+            "data": {
+              "destination_column_name": "data",
+              "type": [
+                "null",
+                "string"
+              ]
+            },
+            "id": {
+              "destination_column_name": "id",
+              "type": [
+                "binary"
+              ]
+            }
+          }
+        },
+        "supported_sync_modes": [
+          "full_refresh",
+          "incremental",
+          "cdc",
+          "strict_cdc"
+        ],
+        "available_update_types": [
+          "eq",
+          "pos",
+          "dv"
+        ],
+        "available_write_modes": [
+          "append",
+          "upsert"
+        ],
+        "sync_mode": "cdc",
+        "destination_database": "mysql:inventory",
+        "destination_table": "events",
+        "selectable_columns": [
+          "_cdc_binlog_file_name",
+          "_cdc_binlog_file_pos",
+          "_cdc_timestamp",
+          "_olake_id",
+          "_olake_timestamp",
+          "_op_type",
+          "data",
+          "id"
+        ],
+        "default_stream_properties": {
+          "normalization": true,
+          "append_mode": false,
+          "update_type": "eq"
+        },
+        "available_cursor_fields": [
+          "data",
+          "id"
+        ],
+        "source_defined_primary_key": [
+          "id"
+        ]
+      }
+    },
+    {
+      "stream": {
+        "name": "orders",
+        "namespace": "inventory",
+        "type_schema": {
+          "properties": {
+            "_cdc_binlog_file_name": {
+              "destination_column_name": "_cdc_binlog_file_name",
+              "olake_column": true,
+              "type": [
+                "null",
+                "string"
+              ]
+            },
+            "_cdc_binlog_file_pos": {
+              "destination_column_name": "_cdc_binlog_file_pos",
+              "olake_column": true,
+              "type": [
+                "integer",
+                "null"
+              ]
+            },
+            "_cdc_timestamp": {
+              "destination_column_name": "_cdc_timestamp",
+              "olake_column": true,
+              "type": [
+                "null",
+                "timestamp_micro"
+              ]
+            },
+            "_olake_id": {
+              "destination_column_name": "_olake_id",
+              "olake_column": true,
+              "type": [
+                "null",
+                "string"
+              ]
+            },
+            "_olake_timestamp": {
+              "destination_column_name": "_olake_timestamp",
+              "olake_column": true,
+              "type": [
+                "null",
+                "timestamp_micro"
+              ]
+            },
+            "_op_type": {
+              "destination_column_name": "_op_type",
+              "olake_column": true,
+              "type": [
+                "null",
+                "string"
+              ]
+            },
+            "data": {
+              "destination_column_name": "data",
+              "type": [
+                "null",
+                "string"
+              ]
+            },
+            "id": {
+              "destination_column_name": "id",
+              "type": [
+                "fixed_binary(16)"
+              ]
+            }
+          }
+        },
+        "supported_sync_modes": [
+          "strict_cdc",
+          "full_refresh",
+          "incremental",
+          "cdc"
+        ],
+        "available_update_types": [
+          "eq",
+          "pos",
+          "dv"
+        ],
+        "available_write_modes": [
+          "append",
+          "upsert"
+        ],
+        "sync_mode": "cdc",
+        "destination_database": "mysql:inventory",
+        "destination_table": "orders",
+        "selectable_columns": [
+          "_cdc_binlog_file_name",
+          "_cdc_binlog_file_pos",
+          "_cdc_timestamp",
+          "_olake_id",
+          "_olake_timestamp",
+          "_op_type",
+          "data",
+          "id"
+        ],
+        "default_stream_properties": {
+          "normalization": true,
+          "append_mode": false,
+          "update_type": "eq"
+        },
+        "available_cursor_fields": [
+          "data",
+          "id"
+        ],
+        "source_defined_primary_key": [
+          "id"
+        ]
+      }
+    }
+  ]
+}

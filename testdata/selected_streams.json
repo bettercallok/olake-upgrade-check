@@ -1,0 +1,21 @@
+{
+  "selected_streams": {
+    "inventory": [
+      {
+        "partition_regex": "",
+        "stream_name": "customers",
+        "sync_mode": "cdc"
+      },
+      {
+        "partition_regex": "",
+        "stream_name": "events",
+        "sync_mode": "cdc"
+      },
+      {
+        "partition_regex": "",
+        "stream_name": "orders",
+        "sync_mode": "cdc"
+      }
+    ]
+  }
+}

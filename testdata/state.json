@@ -1,0 +1,45 @@
+{
+  "type": "STREAM",
+  "version": 10,
+  "streams": [
+    {
+      "stream": "customers",
+      "namespace": "inventory",
+      "sync_mode": "",
+      "state": {
+        "chunks": [
+          {
+            "min": "1",
+            "max": null
+          }
+        ]
+      }
+    },
+    {
+      "stream": "events",
+      "namespace": "inventory",
+      "sync_mode": "",
+      "state": {
+        "chunks": [
+          {
+            "min": "0000000000000001",
+            "max": null
+          }
+        ]
+      }
+    },
+    {
+      "stream": "orders",
+      "namespace": "inventory",
+      "sync_mode": "",
+      "state": {
+        "chunks": [
+          {
+            "min": "0000000000000001",
+            "max": null
+          }
+        ]
+      }
+    }
+  ]
+}

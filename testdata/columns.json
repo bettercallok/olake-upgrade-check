@@ -1,0 +1,38 @@
+[
+    {
+        "DATA_TYPE": "int",
+        "TABLE_NAME": "customers",
+        "COLUMN_NAME": "id",
+        "TABLE_SCHEMA": "inventory"
+    },
+    {
+        "DATA_TYPE": "varchar",
+        "TABLE_NAME": "customers",
+        "COLUMN_NAME": "data",
+        "TABLE_SCHEMA": "inventory"
+    },
+    {
+        "DATA_TYPE": "varbinary",
+        "TABLE_NAME": "events",
+        "COLUMN_NAME": "id",
+        "TABLE_SCHEMA": "inventory"
+    },
+    {
+        "DATA_TYPE": "varchar",
+        "TABLE_NAME": "events",
+        "COLUMN_NAME": "data",
+        "TABLE_SCHEMA": "inventory"
+    },
+    {
+        "DATA_TYPE": "binary",
+        "TABLE_NAME": "orders",
+        "COLUMN_NAME": "id",
+        "TABLE_SCHEMA": "inventory"
+    },
+    {
+        "DATA_TYPE": "varchar",
+        "TABLE_NAME": "orders",
+        "COLUMN_NAME": "data",
+        "TABLE_SCHEMA": "inventory"
+    }
+]

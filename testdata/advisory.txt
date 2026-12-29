@@ -1,0 +1,5 @@
+OLake v1.3.1 release notes, MySQL upgrade
+https://github.com/datazip-inc/olake-go/releases/tag/v1.3.1
+
+"If a backfill on a binary key was interrupted on one of those releases,
+sync it again from the start after upgrading."

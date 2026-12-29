@@ -1,0 +1,8 @@
+{"version": 2, "width": 122, "height": 28, "title": "OLake MySQL upgrade check \u2022 v1.3.0 to v1.3.1"}
+[0.029, "o", "$ ./demo.sh\r\n"]
+[1.231, "o", "inventory.customers  NO_MATCH\r\n  state=10  pending=1  key=id integer_small (catalog)\r\n  No BINARY or VARBINARY chunk key component.\r\n"]
+[1.231, "o", "inventory.events  UNKNOWN\r\n  state=10  pending=1  key=id binary (catalog)\r\n  Chunk key type is ambiguous or missing. Check MySQL DATA_TYPE.\r\ninventory.orders  ACTION_REQUIRED\r\n  state=10  pending=1  key=id fixed_binary(16) (catalog)\r\n  Pending backfill on BINARY or VARBINARY. Sync this stream again from the start after upgrading.\r\nMYSQL_BINARY_BACKFILL_V131 https://github.com/datazip-inc/olake-go/releases/tag/v1.3.1\r\n"]
+[1.243, "o", "Exit code 1\r\n"]
+[4.252, "o", "\r\n$ cat testdata/advisory.txt\r\n"]
+[4.256, "o", "OLake v1.3.1 release notes, MySQL upgrade\r\nhttps://github.com/datazip-inc/olake-go/releases/tag/v1.3.1\r\n\r\n\"If a backfill on a binary key was interrupted on one of those releases,\r\nsync it again from the start after upgrading.\"\r\n"]
+[8.265, "o", "$\r\n"]
